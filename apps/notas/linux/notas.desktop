@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Notas
+Comment=Notas y carpetas, con o sin conexión
+Exec=notas
+Icon=com.misapps.notas
+Categories=Office;Utility;
+StartupWMClass=com.misapps.notas
+Terminal=false
