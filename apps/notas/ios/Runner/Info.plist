@@ -30,6 +30,10 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>NSAlarmKitUsageDescription</key>
 	<string>Para que los recordatorios y eventos importantes suenen como una alarma.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Para poner tus fotos en las notas.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Para hacer fotos y ponerlas en las notas.</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
